@@ -1,0 +1,38 @@
+[
+  {
+    "id": "alonzo",
+    "name": "Alonzo Vega",
+    "home_lat": 29.738,
+    "home_lon": -95.377,
+    "status": "unknown",
+    "contacts": ["marisol", "jamie"],
+    "languages": ["en", "es"]
+  },
+  {
+    "id": "marisol",
+    "name": "Marisol Vega",
+    "home_lat": 29.74,
+    "home_lon": -95.36,
+    "status": "unknown",
+    "contacts": ["alonzo"],
+    "languages": ["en", "es"]
+  },
+  {
+    "id": "jamie",
+    "name": "Jamie Chen",
+    "home_lat": 34.15,
+    "home_lon": -118.13,
+    "status": "unknown",
+    "contacts": ["kai"],
+    "languages": ["en"]
+  },
+  {
+    "id": "kai",
+    "name": "Kai Chen",
+    "home_lat": 34.16,
+    "home_lon": -118.17,
+    "status": "unknown",
+    "contacts": ["jamie"],
+    "languages": ["en", "zh"]
+  }
+]

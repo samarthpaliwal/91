@@ -1,0 +1,50 @@
+[
+  {
+    "id": "crisis_houston_flood",
+    "type": "flood",
+    "severity": 4,
+    "headline": "Flash flooding in Houston metro",
+    "description": "Heavy rainfall has triggered street flooding and bayou overflow in downtown Houston.",
+    "lat": 29.7604,
+    "lon": -95.3698,
+    "updated_at": "2024-04-04T18:35:00Z",
+    "sources": ["NOAA", "Harris County OEM"],
+    "advice": [
+      "Avoid travel across low-water crossings.",
+      "Shelter in multi-story buildings when possible.",
+      "Monitor ReadyHarris alerts."
+    ]
+  },
+  {
+    "id": "crisis_la_wildfire",
+    "type": "fire",
+    "severity": 5,
+    "headline": "Wildfire threatening foothill communities",
+    "description": "Wind-driven flames are approaching Altadena and La Cañada neighborhoods north of Los Angeles.",
+    "lat": 34.2011,
+    "lon": -118.1319,
+    "updated_at": "2024-04-04T18:10:00Z",
+    "sources": ["CalFire", "LA County Fire"],
+    "advice": [
+      "Prepare go-bags and set sprinklers to protect homes.",
+      "Follow evacuation orders from LA County.",
+      "Do not block access roads for firefighters."
+    ]
+  },
+  {
+    "id": "crisis_miami_hurricane",
+    "type": "hurricane",
+    "severity": 3,
+    "headline": "Tropical storm watch for Miami-Dade",
+    "description": "Tropical Storm Iris is expected to strengthen and bring hurricane-force winds within 36 hours.",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "updated_at": "2024-04-04T17:50:00Z",
+    "sources": ["NHC", "Miami-Dade EOC"],
+    "advice": [
+      "Board up windows and secure outdoor furniture.",
+      "Fuel vehicles and charge electronics now.",
+      "Identify your nearest shelter."
+    ]
+  }
+]
