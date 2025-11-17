@@ -1,0 +1,62 @@
+[
+  {
+    "id": "shelter_grb_houston",
+    "name": "George R. Brown Convention Center Shelter",
+    "type": "shelter",
+    "lat": 29.7522,
+    "lon": -95.3573,
+    "capacity": 2000,
+    "occupancy": 1100,
+    "status": "open",
+    "contact": "+1-713-555-9300",
+    "routes": ["Use Avenida De Las Americas entrance", "Avoid McKinney St due to flooding"]
+  },
+  {
+    "id": "clinic_houston_midtown",
+    "name": "Midtown Urgent Care",
+    "type": "medical",
+    "lat": 29.7415,
+    "lon": -95.3762,
+    "capacity": 120,
+    "occupancy": 90,
+    "status": "limited",
+    "contact": "+1-713-555-4410",
+    "routes": ["Entry via Louisiana St"]
+  },
+  {
+    "id": "distribution_la_rosebowl",
+    "name": "Rose Bowl Supply Hub",
+    "type": "distribution",
+    "lat": 34.1613,
+    "lon": -118.1675,
+    "capacity": 800,
+    "occupancy": 340,
+    "status": "open",
+    "contact": "+1-626-555-1188",
+    "routes": ["Use Seco St gate", "210 Freeway exit 20B"]
+  },
+  {
+    "id": "shelter_la_pasadena",
+    "name": "Pasadena High School Shelter",
+    "type": "shelter",
+    "lat": 34.1614,
+    "lon": -118.0955,
+    "capacity": 950,
+    "occupancy": 600,
+    "status": "open",
+    "contact": "+1-626-555-7733",
+    "routes": ["Orange Grove Blvd", "Sierra Madre Blvd"]
+  },
+  {
+    "id": "shelter_miami_coral",
+    "name": "Coral Park High Shelter",
+    "type": "shelter",
+    "lat": 25.7466,
+    "lon": -80.3299,
+    "capacity": 1200,
+    "occupancy": 300,
+    "status": "open",
+    "contact": "+1-305-555-8010",
+    "routes": ["SW 24th St entrance"]
+  }
+]
